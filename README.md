@@ -76,6 +76,10 @@ DevOps & Site Reliability Engineer. I design systems to fail safely, codify the 
 
 ---
 
+## `$ ls ~/side-projects`
+
+- **[MobileReferrals.ca](https://mobilereferrals.ca/)** — independent, dated guides to Canadian carrier and travel-eSIM referral programs (Public Mobile, Fizz, Roamless). The open dataset is at [canadian-referral-programs](https://yzahmed.github.io/canadian-referral-programs/), and the site’s [author page](https://mobilereferrals.ca/author/) documents the verification method and funding.
+
 ## `$ contact --how-to-reach`
 
 - **Portfolio:** [ycodes.ca](https://ycodes.ca), case studies with architecture diagrams
